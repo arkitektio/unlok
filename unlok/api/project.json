@@ -116,7 +116,7 @@
             ],
             "processors": [
                 {
-                    "type": "turms.processors.black.BlackProcessor"
+                    "type": "turms.processors.ruff.RuffProcessor"
                 }
             ],
             "stylers": [

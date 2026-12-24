@@ -52,7 +52,7 @@ projects:
             expand_input_types:
               - input
         processors:
-          - type: turms.processors.black.BlackProcessor
+          - type: turms.processors.ruff.RuffProcessor
         scalar_definitions:
           uuid: str
           Callback: str
